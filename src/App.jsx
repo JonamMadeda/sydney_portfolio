@@ -126,13 +126,13 @@ function Hero() {
         </motion.div>
         <motion.div
           variants={fadeUp}
-          className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-tag-bg border border-gray-100 mb-6"
+          className="inline-flex items-center justify-center gap-2 px-4 py-1.5 rounded-full bg-tag-bg border border-gray-100 mb-6 max-w-full"
         >
-          <span className="relative flex h-2 w-2">
+          <span className="relative flex h-2 w-2 shrink-0">
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-gold opacity-75" />
             <span className="relative inline-flex rounded-full h-2 w-2 bg-gold" />
           </span>
-          <span className="text-navy text-xs font-medium tracking-wide">AWS Cloud Engineer · Open to opportunities</span>
+          <span className="text-navy text-xs font-medium tracking-wide">Open to opportunities</span>
         </motion.div>
         <motion.h1
           variants={fadeUp}
@@ -164,11 +164,11 @@ function Hero() {
             Get in Touch
           </motion.a>
         </motion.div>
-        <motion.div variants={fadeUp} className="mt-12 flex items-center justify-center gap-8 text-sm text-muted">
+        <motion.div variants={fadeUp} className="mt-12 flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-sm text-muted">
           <span><strong className="text-navy">3+</strong> Years Experience</span>
-          <span className="w-px h-4 bg-gray-200" />
+          <span className="hidden sm:block w-px h-4 bg-gray-200" />
           <span><strong className="text-navy">AWS</strong> Focused</span>
-          <span className="w-px h-4 bg-gray-200" />
+          <span className="hidden sm:block w-px h-4 bg-gray-200" />
           <span><strong className="text-navy">8+</strong> Cloud Skills</span>
         </motion.div>
       </motion.div>
