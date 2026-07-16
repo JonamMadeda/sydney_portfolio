@@ -98,7 +98,7 @@ function NavBar() {
 
 function Hero() {
   return (
-    <section className="relative min-h-screen flex items-center justify-center px-6 sm:px-8 lg:px-12 pt-16 overflow-hidden">
+    <section className="relative min-h-screen flex items-center justify-center px-6 sm:px-8 lg:px-12 pt-28 sm:pt-24 overflow-hidden">
       <div className="absolute inset-0 -z-10">
         <div className="absolute -top-24 -left-24 w-96 h-96 rounded-full bg-gold/10 blur-3xl" />
         <div className="absolute top-1/3 -right-20 w-80 h-80 rounded-full bg-navy/5 blur-3xl" />
